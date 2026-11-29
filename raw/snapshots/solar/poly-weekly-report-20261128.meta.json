@@ -1,0 +1,12 @@
+{
+  "source_url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849190380129/index.phtml",
+  "fetched_at": "2026-11-29 07:13:14",
+  "http_status": 200,
+  "sha256_raw": "6f9272cfca5c788ccdab4a9378fb4f4608204535a3bb707ed58f6d0dd3030c43",
+  "raw_bytes": 25082,
+  "text_chars": 1171,
+  "truncated": false,
+  "domain": "solar",
+  "slug": "poly-weekly-report-20261128",
+  "gzip_decoded": false
+}

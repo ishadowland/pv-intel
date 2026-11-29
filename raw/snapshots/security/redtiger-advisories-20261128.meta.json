@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.redtigersecurity.com/advisories",
+  "fetched_at": "2026-11-29 07:13:37",
+  "http_status": 200,
+  "sha256_raw": "f738cdf57c1514dc7df45f5d22033cb16f878acb9cd6602f1cd852b8990ae8b8",
+  "raw_bytes": 226769,
+  "text_chars": 43568,
+  "truncated": false,
+  "domain": "security",
+  "slug": "redtiger-advisories-20261128",
+  "gzip_decoded": false
+}

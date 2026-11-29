@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.ncsc.ch/en/cyberbedrohungen-meldungen/cyberattacks-involving-ai-agents/",
+  "fetched_at": "2026-11-29 07:14:34",
+  "http_status": 200,
+  "sha256_raw": "733fa2a809d0ed2aa5d07e6485189eee362b6f1934b57e88e77369fe22eecb1b",
+  "raw_bytes": 160315,
+  "text_chars": 495,
+  "truncated": false,
+  "domain": "security",
+  "slug": "swiss-bacs-ai-agent-official-20261124",
+  "gzip_decoded": false
+}
