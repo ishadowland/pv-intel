@@ -8,6 +8,11 @@ cd "$REPO_DIR"
 
 MSG="${1:-chore: update pv-intel}"
 
+# 署名（2026-11-30 用户要求：提交时增加署名「公司本地虾」）
+# 放在 commit message 尾部 trailer，GitHub 会在提交页展示为共同作者。
+SIGNATURE_NAME="公司本地虾"
+SIGNATURE_EMAIL="company-local-shrimp@local"
+
 if ! command -v git >/dev/null 2>&1; then
   echo "❌ git 未安装"; exit 1
 fi
@@ -37,7 +42,7 @@ if ! python3 scripts/check_links.py; then
   exit 1
 fi
 
-git commit -m "$MSG"
+git commit -m "$MSG" -m "Co-authored-by: ${SIGNATURE_NAME} <${SIGNATURE_EMAIL}>"
 
 # 禁止 force push；非快进则 rebase
 if ! git push origin main 2>/tmp/pv-intel-push.err; then
