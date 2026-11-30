@@ -28,6 +28,8 @@
 | [tradeContractSchema](requirement-tradeContractSchema-20261112.md) | 需求变更 · P1 | **已挂起** | 18 天 | 产品材料不足（11-12 口径） | D4 冻结字段清单？ |
 | [review-triage](review-triage-20261130.md) | 评审驱动（meta） | **进行中** | 0 天 | — | 12-01 发 4 个 issue |
 
+**对应 issue（2026-11-30 已开，答复截止 12-03）**：[#18](https://github.com/ishadowland/pv-intel/issues/18) P0 自查｜[#19](https://github.com/ishadowland/pv-intel/issues/19) 覆盖度｜[#20](https://github.com/ishadowland/pv-intel/issues/20) 储能收益｜[#21](https://github.com/ishadowland/pv-intel/issues/21) 合约字段
+
 **读法**：状态只有 7 种（见下「状态机与停滞升级」），**「待评审」不许再当默认值用**；停滞天数 = 今天 − 最后状态变更日。
 
 ---
