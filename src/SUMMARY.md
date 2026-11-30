@@ -112,6 +112,7 @@
   - [2026-11-13 日报（第 2 期）](briefings/2026-11-13-daily.md)
   - [2026-11-12 日报（建库首期）](briefings/2026-11-12-daily.md)
 - [🎯 评审输出](deliverables/README.md) — 产品特性 / 需求变更 / 专项整改工作规划
+  - [评审驱动包（产物评审空转专项 · 4 个决定 / 3 条机制补丁 / 硬时间表 · 2026-11-30）](deliverables/review-triage-20261130.md)
   - [储能收益测算模型升级为四段式（产品特性 · P1）](deliverables/feature-storageRevenueModel-20261112.md)
   - [交易合约数据结构扩展（需求变更 · P1）](deliverables/requirement-tradeContractSchema-20261112.md)
   - [对外站点暴露面专项自查（专项整改 · P0）](deliverables/remediation-exposureHygiene-20261112.md)
