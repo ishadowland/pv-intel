@@ -1,0 +1,12 @@
+{
+  "source_url": "https://sysopstechnix.com/cacti-zero-day-4http2root",
+  "fetched_at": "2026-11-30 07:13:11",
+  "http_status": 200,
+  "sha256_raw": "6aea5bb4f12a6d734b87168bb27443eecfa0bc0ecf4b7ece2d57f46600a70c14",
+  "raw_bytes": 550020,
+  "text_chars": 17467,
+  "truncated": false,
+  "domain": "security",
+  "slug": "cacti-4http2root-sysopstechnix-20261127",
+  "gzip_decoded": false
+}

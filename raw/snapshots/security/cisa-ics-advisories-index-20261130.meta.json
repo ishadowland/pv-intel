@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories",
+  "fetched_at": "2026-11-30 07:14:20",
+  "http_status": 200,
+  "sha256_raw": "9d771c6dbce4765ef94bf6145b37f2949317224f23a7ede44d30949fd952214e",
+  "raw_bytes": 339187,
+  "text_chars": 2020,
+  "truncated": false,
+  "domain": "security",
+  "slug": "cisa-ics-advisories-index-20261130",
+  "gzip_decoded": false
+}
