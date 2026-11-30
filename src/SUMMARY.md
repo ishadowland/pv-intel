@@ -100,7 +100,7 @@
   - [2026-11-26 日报（第 10 期：KEV 11-25 批次十条 / 版本基线矩阵 / 工程文件成为新暴露面）](briefings/2026-11-26-daily.md)
   - [2026-11-27 日报（第 11 期：KEV 目录基线 / 官方 feed 首次直抓 / 首份带取证字段的 WAF 报告）](briefings/2026-11-27-daily.md)
   - [2026-11-29 日报（第 13 期：GT13 管理面战役 / 设定值篡改 / 瑞士 BACS 智能体攻击）](briefings/2026-11-29-daily.md)
-  - [2026-W48 周报（2026-11-23 ~ 11-29）：KEV 采集改官方 feed 快照 diff 首次落地并验证 / 「归零」与日历误算两条表述被废 / 减产周期实际结束 / 管理面资产类别空白](briefings/2026-W48-weekly.md)
+  - [2026-W48 周报（重抓核验版 · 2026-11-23 ~ 11-30）：22 条旧版主张逐条对账（属实 13 / 修正 3 / 部分属实 3 / 降级或改述 2 / 无法复现 1）/ 广期所「限仓」实为交易限额上调 / KEV「37 条」来自截断快照 / 6 个 agent 横向能力评估](briefings/2026-W48-weekly.md)
   - [2026-W48 网络安全切片（安全趋势 + 评审预筛安全条目 20/1 + 未闭环安全项 8）](briefings/2026-W48-weekly-security.md)
   - [2026-W47 周报（2026-11-16 ~ 11-22）](briefings/2026-W47-weekly.md)
   - [2026-11-17 日报（第 5 期）](briefings/2026-11-17-daily.md)
@@ -112,6 +112,7 @@
   - [2026-11-13 日报（第 2 期）](briefings/2026-11-13-daily.md)
   - [2026-11-12 日报（建库首期）](briefings/2026-11-12-daily.md)
 - [🎯 评审输出](deliverables/README.md) — 产品特性 / 需求变更 / 专项整改工作规划
+  - [评审驱动包（产物评审空转专项 · 4 个决定 / 3 条机制补丁 / 硬时间表 · 2026-11-30）](deliverables/review-triage-20261130.md)
   - [储能收益测算模型升级为四段式（产品特性 · P1）](deliverables/feature-storageRevenueModel-20261112.md)
   - [交易合约数据结构扩展（需求变更 · P1）](deliverables/requirement-tradeContractSchema-20261112.md)
   - [对外站点暴露面专项自查（专项整改 · P0）](deliverables/remediation-exposureHygiene-20261112.md)
