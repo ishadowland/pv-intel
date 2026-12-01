@@ -1,0 +1,12 @@
+{
+  "source_url": "https://exeo.net/en/threat-intelligence/actively-exploited-information-disclosure-vulnerability-in-typo3-cms-cve-2026-125160",
+  "fetched_at": "2026-12-02 07:21:32",
+  "http_status": 200,
+  "sha256_raw": "51e9d1f0723d368ca880fe3e6aed5eb6620a14fc025db6f126ffba04eee25a0d",
+  "raw_bytes": 210119,
+  "text_chars": 8906,
+  "truncated": false,
+  "domain": "security",
+  "slug": "exeo-typo3-125160-20261130",
+  "gzip_decoded": false
+}

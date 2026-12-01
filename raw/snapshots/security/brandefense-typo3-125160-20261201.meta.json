@@ -1,0 +1,12 @@
+{
+  "source_url": "https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-125160",
+  "fetched_at": "2026-12-02 07:21:30",
+  "http_status": 200,
+  "sha256_raw": "a6fdd723eb81265de3490336073c54a7ff8655c819b5f0f16071ffe5f9b60c31",
+  "raw_bytes": 61333,
+  "text_chars": 6822,
+  "truncated": false,
+  "domain": "security",
+  "slug": "brandefense-typo3-125160-20261201",
+  "gzip_decoded": false
+}

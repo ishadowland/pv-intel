@@ -1,0 +1,12 @@
+{
+  "source_url": "https://cyfar.ca/posts/wago-os-linux-cve-2026-80466-cve-2026-88850",
+  "fetched_at": "2026-12-02 07:13:34",
+  "http_status": 200,
+  "sha256_raw": "26098e7915ead1e7931ec183e09e39f1ce10315da32c65a149f4d7b493da1aac",
+  "raw_bytes": 122796,
+  "text_chars": 4334,
+  "truncated": false,
+  "domain": "security",
+  "slug": "cyfar-wago-os-linux",
+  "gzip_decoded": false
+}

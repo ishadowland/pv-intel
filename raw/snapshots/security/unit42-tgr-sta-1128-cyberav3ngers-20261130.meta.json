@@ -1,0 +1,12 @@
+{
+  "source_url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/",
+  "fetched_at": "2026-12-02 07:33:28",
+  "http_status": 200,
+  "sha256_raw": "d82483fc2a4348e125ad04c3ef453874371b93fbb89ee8961d61c0c5e37b177f",
+  "raw_bytes": 261192,
+  "text_chars": 28949,
+  "truncated": false,
+  "domain": "security",
+  "slug": "unit42-tgr-sta-1128-cyberav3ngers-20261130",
+  "gzip_decoded": false
+}

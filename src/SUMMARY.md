@@ -7,6 +7,7 @@
 # 情报采集域
 
 - [☀️ 光伏产业](solar-industry/README.md) — 产业链供需 / 价格曲线 / 技术路线 / 装机与出口数据
+  - [主链价格与库存 11-30 ~ 12-01 日度快照（期货与现货反向连续两日 · 仓单单日 +53% · 复投料连续两日各降 1 元）](solar-industry/chainPriceInventory-2026-12-01.md)
   - [主链价格与库存 11-27 日度快照（研报挂网日 ≠ 行情日 · 硅料三轨 · 广期所限仓 12-01 生效）](solar-industry/chainPriceInventory-2026-11-27.md)
   - [主链价格与库存 11-26 日度快照（期货首现价涨仓减 · 现货同日持平 · SMM 三个月组件轨迹 · 12 月展望区间）](solar-industry/chainPriceInventory-2026-11-26.md)
   - [主链价格与库存 11-25 日度快照（期货持仓三元组首次齐备 · 价跌仓增 · 硅料稳定双轨 · 时间戳陷阱样本）](solar-industry/chainPriceInventory-2026-11-25.md)
@@ -26,6 +27,10 @@
   - [光伏玻璃成本端上行（2026-11）](solar-industry/solarGlassCostUp-2026-11.md)
   - [新型电力系统的安全风险（2026-10-29 院刊综述）](solar-industry/newTypePowerSystemSecurity-2026.md)
 - [📜 政策发文](policy/README.md) — 部委与地方政策原文 / 解读 / 对产品的约束条款
+  - [光伏发电利用率统计监测管理办法（征求意见稿 · 样板逆变器法 5%–10% · 场站原因受限 7 类）](policy/neaPvUtilizationRateMonitoring2026-2026.md)
+  - [国家能源局公告 2026 年第 6 号：93 个「人工智能+」能源试点项目（绿电直连 / 虚拟电厂 / 绿色燃料 / 零碳园区）](policy/neaAiEnergyPilotList2026-2026.md)
+  - [安徽明光市清退 13 户超期未开工分布式光伏项目（接入意见后 12 个月起算 · 连续三轮公示放大）](policy/mingguangDpvClearance2026-2026.md)
+  - [山东省《固体废物综合治理行动实施方案》（鲁政办发〔2026〕13 号 · 首份点名光伏组件的省级 EPR 文件）](policy/shandongSolidWasteEprPvModule2026-2026.md)
   - [江苏 2027 年机制电价竞价（申报电量上限按类型逐类拆开 · 下限降至 0.20 · 竞价启动通知）](policy/jiangsuMechanismAuction2027-2026.md)
   - [广东首批存量地面集中式光伏竞配入选清单（13 个 · 135.843 万千瓦 · 逐项目两列承诺比例）](policy/guangdongExistingGroundPvAllocation2026-2026.md)
   - [「反内卷」三件可对账的东西（硅料自律底线 4.3 万元/吨 · 相互监督举报机制 · 交易所限仓）](policy/miitPvAntiInvolutionSymposium2026-2026.md)
@@ -55,6 +60,12 @@
   - [湖南省 2026 年度机制电价竞价（聚合商写入竞价主体 · 保函 Σ 公式 · 边际 30%）](policy/hunanMechanismAuction2026-2026.md)
   - [韶关市分布式光伏「四可」接入改造通知（双档硬截止日 · 不予并网 · 全流程调控测试）](policy/shaoguanSikeRetrofit2026-2026.md)
 - [🛡️ 网络安全情报](security-intel/README.md) — CVE / WAF 攻击面 / 合规基线 / 内部安全动态
+  - [Unit 42 / Siemens ProductCERT：TGR-STA-1128（CyberAv3ngers）18 个月 ICS 战役（英国能源行业 · 零漏洞攻击 · 改安全逻辑本体）](security-intel/unit42TgrSta1128CyberAv3ngersIcs-2026-11.md)
+  - [CloudSEK「React2Keys」战役（React2Shell CVE-2025-55182 · 5 万凭据 · 绕过 WAF 直连源站 · 补丁不清残留）](security-intel/react2KeysCredentialHarvestCampaign-2026-11.md)
+  - [CISA KEV 2026-11-30 批次两条（Rejetto HFS 弱 PRNG + TYPO3 信息泄露 · 官方 feed diff 第二次干净执行）](security-intel/cisaKev20261130Batch-2026-11.md)
+  - [CISA ICSA-26-335-01：WAGO OS Linux 命令注入 + PROFIBUS 配置越权（写入点与执行点分离）](security-intel/icsa2633501WagoOsLinux-2026-11.md)
+  - [公安部网安局「净网—2026」10 起典型案例（首份国家级刑事打击通报 · 篡改加油机计量数据）](security-intel/mpsNet2026TenHackCases-2026-11.md)
+  - [WAF 巡检 2026-12-01 20:37 轮（`.git/HEAD` 实测命中我方站点 · 字段完备性回归）](security-intel/wafInspectionSeries20261201-2026-11.md)
   - [CISA KEV 2026-11-27 批次三条（GeoServer ×2 + Drupal Core ×1 · 首次执行官方 feed diff）](security-intel/cisaKev20261127GeoServerDrupalBatch-2026-11.md)
   - [SAP GitHub 令牌被窃致源码被复制与篡改（Project Granite · BSI 同日警告）](security-intel/sapGithubTokenSupplyChainIncident-2026-11.md)
   - [WAF 巡检 2026-11-27 20:37 轮（「需拉黑归零」与「今日新增 4 个」并存）](security-intel/wafInspectionSeries20261127-2026-11.md)
@@ -94,6 +105,7 @@
 # 产出域
 
 - [📋 定期简报](briefings/README.md) — 日报 / 周报 / 月报，按周期归档
+  - [2026-12-02 日报（第 14 期：Unit 42 TGR-STA-1128 英国能源 ICS 战役 / React2Keys 绕过 WAF 直连源站 / KEV 11-30 批次 / WAF `.git/HEAD` 实测命中）](briefings/2026-12-02-daily.md)
   - [2026-11-28 日报（第 12 期：首次执行官方 feed diff / 研报日期错位 / 硅料三轨 / 「归零」作废）](briefings/2026-11-28-daily.md)
   - [2026-11-24 日报（GB 47834 强制国标真身 / 组件价格双向分化 / 竞态绕过认证首证）](briefings/2026-11-24-daily.md)
   - [2026-11-25 日报（第 9 期：挪威能源行业被窃密钥 / Danfoss 国家级归因 / 工业微电网 60%·20%）](briefings/2026-11-25-daily.md)
@@ -117,6 +129,7 @@
   - [交易合约数据结构扩展（需求变更 · P1）](deliverables/requirement-tradeContractSchema-20261112.md)
   - [对外站点暴露面专项自查（专项整改 · P0）](deliverables/remediation-exposureHygiene-20261112.md)
   - [攻击手法→防线覆盖度对照（专项整改 · P1 · 方向级）](deliverables/remediation-defenseTacticCoverage-20261112.md)
+  - [对外站点暴露面台账专项自查（专项整改 · P0 · 2026-12-01）](deliverables/remediation-exposureSurfaceInventory-20261201.md)
 
 ---
 

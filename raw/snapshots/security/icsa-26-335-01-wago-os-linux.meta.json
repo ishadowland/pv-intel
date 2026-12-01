@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+  "fetched_at": "2026-12-02 07:11:55",
+  "http_status": 200,
+  "sha256_raw": "409dd1f4f3e14e50a809e51754099c5327918610daf2cc540dbd908e52a3739a",
+  "raw_bytes": 91201,
+  "text_chars": 24328,
+  "truncated": false,
+  "domain": "security",
+  "slug": "icsa-26-335-01-wago-os-linux",
+  "gzip_decoded": false
+}

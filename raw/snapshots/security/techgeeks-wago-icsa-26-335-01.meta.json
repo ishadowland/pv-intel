@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.techgeeks.org/security-notice-wago-os-linux-icsa-26-335-01",
+  "fetched_at": "2026-12-02 07:13:32",
+  "http_status": 200,
+  "sha256_raw": "08fa00749f99d5427bb04b1e561f8d69652690f84a1ddc60b08048a180683f7a",
+  "raw_bytes": 161665,
+  "text_chars": 5859,
+  "truncated": false,
+  "domain": "security",
+  "slug": "techgeeks-wago-icsa-26-335-01",
+  "gzip_decoded": false
+}

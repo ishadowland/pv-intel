@@ -1,0 +1,12 @@
+{
+  "source_url": "https://intel.neosec.eu/en/cve/CVE-2026-125160",
+  "fetched_at": "2026-12-02 07:21:34",
+  "http_status": 200,
+  "sha256_raw": "fcd0960763b32c09c605d39ecff6f2c7af55b706e8e2efcc56dfe07087f28cdc",
+  "raw_bytes": 433964,
+  "text_chars": 22733,
+  "truncated": false,
+  "domain": "security",
+  "slug": "neosec-typo3-125160",
+  "gzip_decoded": false
+}

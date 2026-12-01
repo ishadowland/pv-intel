@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.databm.com/photovoltaic",
+  "fetched_at": "2026-12-02 07:15:14",
+  "http_status": 200,
+  "sha256_raw": "e40373a5748d843c9881c881e86f4cb8160725fc9fd6353a89e22c51fa89109a",
+  "raw_bytes": 105515,
+  "text_chars": 9577,
+  "truncated": false,
+  "domain": "solar",
+  "slug": "databm-pv-price-20261202",
+  "gzip_decoded": false
+}

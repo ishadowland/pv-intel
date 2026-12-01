@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+  "fetched_at": "2026-12-02 07:11:25",
+  "http_status": 200,
+  "sha256_raw": "c376a07bbfb5b1b9e59210b4836b47fa7bd3008671f74b925a62e5821538f69f",
+  "raw_bytes": 1907769,
+  "text_chars": 1569890,
+  "truncated": false,
+  "domain": "security",
+  "slug": "cisa-kev-catalog-feed-20261202",
+  "gzip_decoded": false
+}
