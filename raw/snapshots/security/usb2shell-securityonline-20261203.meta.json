@@ -1,0 +1,12 @@
+{
+  "source_url": "https://securityonline.info/cve-2026-98232-usb2shell-linux-vulnerability/",
+  "fetched_at": "2026-12-03 07:45:55",
+  "http_status": 200,
+  "sha256_raw": "874a20ce9e697bd739562c6f59baf91194cce9ce8f7bf7dc95e746eed08021b2",
+  "raw_bytes": 204584,
+  "text_chars": 5028,
+  "truncated": false,
+  "domain": "security",
+  "slug": "usb2shell-securityonline-20261203",
+  "gzip_decoded": false
+}

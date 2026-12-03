@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+  "fetched_at": "2026-12-03 08:16:14",
+  "http_status": 200,
+  "sha256_raw": "88ab23f244060886d4d403ec67fe3e02a6c032ba19af0cb0ee279ce1c3edd27c",
+  "raw_bytes": 57590,
+  "text_chars": 5605,
+  "truncated": false,
+  "domain": "security",
+  "slug": "cisa-aof-alert-20261130",
+  "gzip_decoded": false
+}

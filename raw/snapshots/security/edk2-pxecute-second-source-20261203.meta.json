@@ -1,0 +1,12 @@
+{
+  "source_url": "https://community.opentextcybersecurity.com/vulnerability-vault-228/google-and-anthropic-ai-found-an-18-year-old-uefi-flaw-that-can-bypass-secure-boot-366338",
+  "fetched_at": "2026-12-03 07:43:21",
+  "http_status": 200,
+  "sha256_raw": "0794951bd8172a5ad3b023c1258eed50cdf70efa4ae46e726065f895d35ddc76",
+  "raw_bytes": 215866,
+  "text_chars": 3237,
+  "truncated": false,
+  "domain": "security",
+  "slug": "edk2-pxecute-second-source-20261203",
+  "gzip_decoded": false
+}

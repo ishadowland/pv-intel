@@ -1,0 +1,12 @@
+{
+  "source_url": "https://hostedscan.com/nuclei-vulnerability-scan",
+  "fetched_at": "2026-12-03 07:21:09",
+  "http_status": 200,
+  "sha256_raw": "06413964c230ab1ac3d8d099fb47cc9af80762b9cae4b25a49eba14df39ff4a4",
+  "raw_bytes": 199315,
+  "text_chars": 7498,
+  "truncated": false,
+  "domain": "security",
+  "slug": "nuclei-template-catalog-hostedscan-20261203",
+  "gzip_decoded": false
+}

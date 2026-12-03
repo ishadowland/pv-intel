@@ -1,0 +1,12 @@
+{
+  "source_url": "https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-97631",
+  "fetched_at": "2026-12-03 07:49:17",
+  "http_status": 200,
+  "sha256_raw": "3e4426aeb2947ddb05663fc7c8bb5e87746d5b27636972ca82ee4e4549426e9a",
+  "raw_bytes": 69033,
+  "text_chars": 11604,
+  "truncated": false,
+  "domain": "security",
+  "slug": "edk2-brandefense-20261203",
+  "gzip_decoded": false
+}

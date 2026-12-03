@@ -1,0 +1,12 @@
+{
+  "source_url": "https://threatticker.com/news/google-and-anthropic-surface-pxecute-flaw-in-edk-ii-an-18-year-old-pxe-bug-in",
+  "fetched_at": "2026-12-03 07:42:47",
+  "http_status": 200,
+  "sha256_raw": "f3eed8fd073dcc3116855300b3d69ae56b32e523599fad1b18bb55832ada666f",
+  "raw_bytes": 44537,
+  "text_chars": 6726,
+  "truncated": false,
+  "domain": "security",
+  "slug": "edk2-pxecute-20261203",
+  "gzip_decoded": false
+}

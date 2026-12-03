@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.energytrend.com/solar-price.html",
+  "fetched_at": "2026-12-03 07:12:13",
+  "http_status": 200,
+  "sha256_raw": "f562b814afb4053af0fa5b8cbd50ff42d461b7e48ac59121d29f4df2c1f38c01",
+  "raw_bytes": 54244,
+  "text_chars": 8079,
+  "truncated": false,
+  "domain": "solar",
+  "slug": "chain-price-energytrend-20261202",
+  "gzip_decoded": false
+}

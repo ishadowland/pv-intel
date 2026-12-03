@@ -7,6 +7,8 @@
 # 情报采集域
 
 - [☀️ 光伏产业](solar-industry/README.md) — 产业链供需 / 价格曲线 / 技术路线 / 装机与出口数据
+  - [主链价格与库存 12-03 日度快照（集邦官方中文价格页快照 · 期现商基差口径 · 周频源零增量由 SHA256 字节级证明）](solar-industry/chainPriceInventory-2026-12-03.md)
+  - [主链价格与库存 12-02 日度快照（中游全线下跌 · 组件零变动 · 期货价跌减仓缩量连续第二日）](solar-industry/chainPriceInventory-2026-12-02.md)
   - [主链价格与库存 11-30 ~ 12-01 日度快照（期货与现货反向连续两日 · 仓单单日 +53% · 复投料连续两日各降 1 元）](solar-industry/chainPriceInventory-2026-12-01.md)
   - [主链价格与库存 11-27 日度快照（研报挂网日 ≠ 行情日 · 硅料三轨 · 广期所限仓 12-01 生效）](solar-industry/chainPriceInventory-2026-11-27.md)
   - [主链价格与库存 11-26 日度快照（期货首现价涨仓减 · 现货同日持平 · SMM 三个月组件轨迹 · 12 月展望区间）](solar-industry/chainPriceInventory-2026-11-26.md)
@@ -27,6 +29,10 @@
   - [光伏玻璃成本端上行（2026-11）](solar-industry/solarGlassCostUp-2026-11.md)
   - [新型电力系统的安全风险（2026-10-29 院刊综述）](solar-industry/newTypePowerSystemSecurity-2026.md)
 - [📜 政策发文](policy/README.md) — 部委与地方政策原文 / 解读 / 对产品的约束条款
+  - [国家发改委令第 50 号《能源保供中长期合同管理办法（试行）》（2026-12-01 施行 · 售电公司入义务主体 · 省级签约比例）](policy/energySupplyContractMeasures2026-2026.md)
+  - [贵州省 2027 年新能源增量项目机制电价竞价（价格带三年不变只缩量 · 分布式竞价资格两段式前置流程）](policy/guizhouMechanismAuction2027-2026.md)
+  - [中山市《分布式光伏发电开发建设管理办法》（地市级全流程 · 四类容量电压阈值表 · 备案后 2 年未开工撤回）](policy/zhongshanDpvManagement2026-2026.md)
+  - [青海省 2026 年第四季度分布式光伏可开放容量公示（全省 45 县市全黄 · DL/T 2041 新旧版本断层）](policy/qinghaiDpvOpenCapacity2026Q4-2026.md)
   - [光伏发电利用率统计监测管理办法（征求意见稿 · 样板逆变器法 5%–10% · 场站原因受限 7 类）](policy/neaPvUtilizationRateMonitoring2026-2026.md)
   - [国家能源局公告 2026 年第 6 号：93 个「人工智能+」能源试点项目（绿电直连 / 虚拟电厂 / 绿色燃料 / 零碳园区）](policy/neaAiEnergyPilotList2026-2026.md)
   - [安徽明光市清退 13 户超期未开工分布式光伏项目（接入意见后 12 个月起算 · 连续三轮公示放大）](policy/mingguangDpvClearance2026-2026.md)
@@ -60,6 +66,11 @@
   - [湖南省 2026 年度机制电价竞价（聚合商写入竞价主体 · 保函 Σ 公式 · 边际 30%）](policy/hunanMechanismAuction2026-2026.md)
   - [韶关市分布式光伏「四可」接入改造通知（双档硬截止日 · 不予并网 · 全流程调控测试）](policy/shaoguanSikeRetrofit2026-2026.md)
 - [🛡️ 网络安全情报](security-intel/README.md) — CVE / WAF 攻击面 / 合规基线 / 内部安全动态
+  - [CISA 11-30 AOF 官方警报 + FBI 90 天 Countershift 战役（点名五款 AOF · 不改 TTP 只提速 · 三小时特权访问）](security-intel/cisaAofAlertCountershift2026-2026-12.md)
+  - [EDK II PXEcute CVE-2026-97631（绕过 Secure Boot · 双 AI 独立发现 · 补丁合并 ≠ 资产已修）](security-intel/edk2PxecuteCve202697631-2026-12.md)
+  - [CVE-2026-98232 / usb2shell（物理接入即 root · 加固反而扩大攻击面 · 失败不崩可无限重试）](security-intel/usb2shellCve202698232-2026-12.md)
+  - [暴露面自查的模板化清单（nuclei exposures 类目 · 三维度框架 · 凭据侧只覆盖 .env 家族）](security-intel/exposureSurfaceTemplateCatalog-2026-12.md)
+  - [WAF 巡检 2026-12-02 20:38 轮（14 源 IP 全需拉黑且全在黑名单 · 三族路径同轮命中同一主机）](security-intel/wafInspectionSeries20261202-2026-12.md)
   - [Unit 42 / Siemens ProductCERT：TGR-STA-1128（CyberAv3ngers）18 个月 ICS 战役（英国能源行业 · 零漏洞攻击 · 改安全逻辑本体）](security-intel/unit42TgrSta1128CyberAv3ngersIcs-2026-11.md)
   - [CloudSEK「React2Keys」战役（React2Shell CVE-2025-55182 · 5 万凭据 · 绕过 WAF 直连源站 · 补丁不清残留）](security-intel/react2KeysCredentialHarvestCampaign-2026-11.md)
   - [CISA KEV 2026-11-30 批次两条（Rejetto HFS 弱 PRNG + TYPO3 信息泄露 · 官方 feed diff 第二次干净执行）](security-intel/cisaKev20261130Batch-2026-11.md)
@@ -105,6 +116,7 @@
 # 产出域
 
 - [📋 定期简报](briefings/README.md) — 日报 / 周报 / 月报，按周期归档
+  - [2026-12-03 日报（第 15 期：CISA AOF 警报 + FBI Countershift / EDK II PXEcute 绕过 Secure Boot / usb2shell 物理接入即 root / 集邦中文页低点录入错误 / 零增量由 SHA256 证明）](briefings/2026-12-03-daily.md)
   - [2026-12-02 日报（第 14 期：Unit 42 TGR-STA-1128 英国能源 ICS 战役 / React2Keys 绕过 WAF 直连源站 / KEV 11-30 批次 / WAF `.git/HEAD` 实测命中）](briefings/2026-12-02-daily.md)
   - [2026-11-28 日报（第 12 期：首次执行官方 feed diff / 研报日期错位 / 硅料三轨 / 「归零」作废）](briefings/2026-11-28-daily.md)
   - [2026-11-24 日报（GB 47834 强制国标真身 / 组件价格双向分化 / 竞态绕过认证首证）](briefings/2026-11-24-daily.md)

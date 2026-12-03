@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.pk-sharma.com/briefing/tianocore-edk2-pxe-flaw-2010-code-runs-before-secure-boot-no-stable-fix",
+  "fetched_at": "2026-12-03 07:49:19",
+  "http_status": 200,
+  "sha256_raw": "e464dfec526bceeefb1d08df47a8af8ae17c54ed589af7e5006bb924adbf8be8",
+  "raw_bytes": 282948,
+  "text_chars": 23139,
+  "truncated": false,
+  "domain": "security",
+  "slug": "edk2-pksharma-advisory-fields-20261203",
+  "gzip_decoded": false
+}

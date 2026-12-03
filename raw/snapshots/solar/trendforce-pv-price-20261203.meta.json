@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.trendforce.cn/price/pv",
+  "fetched_at": "2026-12-03 08:14:57",
+  "http_status": 200,
+  "sha256_raw": "f62fb362b74154094466206ee36030fc31e81dd737d98e1ea316314595ec278d",
+  "raw_bytes": 143852,
+  "text_chars": 1467,
+  "truncated": false,
+  "domain": "solar",
+  "slug": "trendforce-pv-price-20261203",
+  "gzip_decoded": false
+}

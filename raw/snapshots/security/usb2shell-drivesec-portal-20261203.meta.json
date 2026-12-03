@@ -1,0 +1,12 @@
+{
+  "source_url": "https://usb2shell.com/",
+  "fetched_at": "2026-12-03 07:44:17",
+  "http_status": 200,
+  "sha256_raw": "b506b1e301f9a2caffcc9a94303147030dd336e6fe9f8095023820aead859697",
+  "raw_bytes": 14400,
+  "text_chars": 5357,
+  "truncated": false,
+  "domain": "security",
+  "slug": "usb2shell-drivesec-portal-20261203",
+  "gzip_decoded": false
+}
