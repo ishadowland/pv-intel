@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.whitehouse.gov/oncd/",
+  "fetched_at": "2026-12-04 07:13:58",
+  "http_status": 200,
+  "sha256_raw": "910d8bde420985f74e89de82d3abfcb6db4d50446320fd4561564edfa68f9bc1",
+  "raw_bytes": 243197,
+  "text_chars": 1858,
+  "truncated": false,
+  "domain": "security",
+  "slug": "oncd-home-20261204",
+  "gzip_decoded": false
+}

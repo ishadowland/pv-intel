@@ -1,0 +1,12 @@
+{
+  "source_url": "https://recentbreaches.com/vulnerabilities",
+  "fetched_at": "2026-12-04 07:13:25",
+  "http_status": 200,
+  "sha256_raw": "d5dc54dd7f99df61c82a5acb1b15fa9a743fe78471bff93990c3359628591530",
+  "raw_bytes": 1595373,
+  "text_chars": 60018,
+  "truncated": true,
+  "domain": "security",
+  "slug": "kev-recentbreaches-20261204",
+  "gzip_decoded": false
+}

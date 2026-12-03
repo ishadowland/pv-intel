@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.cisa.gov/news-events/news",
+  "fetched_at": "2026-12-04 07:12:53",
+  "http_status": 200,
+  "sha256_raw": "91d4990fdc7945a68624d78b57503963c56c1fec63a4e5c59aaf5508e3d23252",
+  "raw_bytes": 88051,
+  "text_chars": 1719,
+  "truncated": false,
+  "domain": "security",
+  "slug": "cisa-news-index-20261204",
+  "gzip_decoded": false
+}

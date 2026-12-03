@@ -1,0 +1,12 @@
+{
+  "source_url": "https://securityonline.info/acronis-backup-plugin-cve-2026-87887-exploited",
+  "fetched_at": "2026-12-04 07:13:56",
+  "http_status": 200,
+  "sha256_raw": "5d38caf256aebcfee9ee6b5d3facc5d1b4e3839afd6806e1e179244f781211f7",
+  "raw_bytes": 203579,
+  "text_chars": 4895,
+  "truncated": false,
+  "domain": "security",
+  "slug": "acronis-securityonline-20261203",
+  "gzip_decoded": false
+}

@@ -1,0 +1,12 @@
+{
+  "source_url": "https://security-advisory.acronis.com/advisories/SEC-12645",
+  "fetched_at": "2026-12-04 07:12:04",
+  "http_status": 200,
+  "sha256_raw": "6f555edc5b2914f6b79ae2ff45095aea859c5c8515c9ec57fd342f96517bbcac",
+  "raw_bytes": 3916,
+  "text_chars": 35,
+  "truncated": false,
+  "domain": "security",
+  "slug": "acronis-backup-sec-12645-20261204",
+  "gzip_decoded": false
+}

@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "fetched_at": "2026-12-04 07:12:51",
+  "http_status": 200,
+  "sha256_raw": "6f6fc15bb55281335c58105ebd30473581f66c43d58878147b1fd5d7d000d075",
+  "raw_bytes": 52954,
+  "text_chars": 2374,
+  "truncated": false,
+  "domain": "security",
+  "slug": "cisa-kev-alert-20261203-acronis",
+  "gzip_decoded": false
+}

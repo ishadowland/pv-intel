@@ -7,6 +7,7 @@
 # 情报采集域
 
 - [☀️ 光伏产业](solar-industry/README.md) — 产业链供需 / 价格曲线 / 技术路线 / 装机与出口数据
+  - [主链价格与库存 12-04 日度快照（源更新了但价格表一字未改 · 周频源涨跌是周环比 · 开工率分企业档 · 组件交付价）](solar-industry/chainPriceInventory-2026-12-04.md)
   - [主链价格与库存 12-03 日度快照（集邦官方中文价格页快照 · 期现商基差口径 · 周频源零增量由 SHA256 字节级证明）](solar-industry/chainPriceInventory-2026-12-03.md)
   - [主链价格与库存 12-02 日度快照（中游全线下跌 · 组件零变动 · 期货价跌减仓缩量连续第二日）](solar-industry/chainPriceInventory-2026-12-02.md)
   - [主链价格与库存 11-30 ~ 12-01 日度快照（期货与现货反向连续两日 · 仓单单日 +53% · 复投料连续两日各降 1 元）](solar-industry/chainPriceInventory-2026-12-01.md)
@@ -29,6 +30,7 @@
   - [光伏玻璃成本端上行（2026-11）](solar-industry/solarGlassCostUp-2026-11.md)
   - [新型电力系统的安全风险（2026-10-29 院刊综述）](solar-industry/newTypePowerSystemSecurity-2026.md)
 - [📜 政策发文](policy/README.md) — 部委与地方政策原文 / 解读 / 对产品的约束条款
+  - [江苏省分布式光伏发展实施方案 2026-2030（695 号文 · 备案时限化 24 小时+3 工作日 · 整村调节标准 · 上网模式可变更一次）](policy/jiangsuDpvDevelopmentPlan20262030-2026.md)
   - [国家发改委令第 50 号《能源保供中长期合同管理办法（试行）》（2026-12-01 施行 · 售电公司入义务主体 · 省级签约比例）](policy/energySupplyContractMeasures2026-2026.md)
   - [贵州省 2027 年新能源增量项目机制电价竞价（价格带三年不变只缩量 · 分布式竞价资格两段式前置流程）](policy/guizhouMechanismAuction2027-2026.md)
   - [中山市《分布式光伏发电开发建设管理办法》（地市级全流程 · 四类容量电压阈值表 · 备案后 2 年未开工撤回）](policy/zhongshanDpvManagement2026-2026.md)
@@ -66,6 +68,9 @@
   - [湖南省 2026 年度机制电价竞价（聚合商写入竞价主体 · 保函 Σ 公式 · 边际 30%）](policy/hunanMechanismAuction2026-2026.md)
   - [韶关市分布式光伏「四可」接入改造通知（双档硬截止日 · 不予并网 · 全流程调控测试）](policy/shaoguanSikeRetrofit2026-2026.md)
 - [🛡️ 网络安全情报](security-intel/README.md) — CVE / WAF 攻击面 / 合规基线 / 内部安全动态
+  - [NSA / ONCD / CISA 后量子密码迁移三件套（12-02 同日双文档 · PP-26-4956 六项行动 · AI 首现密码学基础侧）](security-intel/nsaOncdCisaPqcJointStatement2026-2026-12.md)
+  - [WAF 巡检 2026-12-03 20:37 轮（全局拉黑被人工暂停至 12-10 · 零读数有了确切成因 · 已删除数首次下降）](security-intel/wafInspectionSeries20261203-2026-12.md)
+  - [CISA KEV 12-03 批次 CVE-2026-87887（Acronis 备份插件 · 同一插件 60 天两次进 KEV · 版本号更高反而必须降级）](security-intel/cisaKev20261203AcronisBatch-2026-12.md)
   - [CISA 11-30 AOF 官方警报 + FBI 90 天 Countershift 战役（点名五款 AOF · 不改 TTP 只提速 · 三小时特权访问）](security-intel/cisaAofAlertCountershift2026-2026-12.md)
   - [EDK II PXEcute CVE-2026-97631（绕过 Secure Boot · 双 AI 独立发现 · 补丁合并 ≠ 资产已修）](security-intel/edk2PxecuteCve202697631-2026-12.md)
   - [CVE-2026-98232 / usb2shell（物理接入即 root · 加固反而扩大攻击面 · 失败不崩可无限重试）](security-intel/usb2shellCve202698232-2026-12.md)
@@ -116,6 +121,7 @@
 # 产出域
 
 - [📋 定期简报](briefings/README.md) — 日报 / 周报 / 月报，按周期归档
+  - [2026-12-04 日报（第 16 期：WAF 全局拉黑被人工暂停 / 快照 diff 的对称另一半 / PQC 三件套 / Acronis 进 KEV / 江苏 695 号文）](briefings/2026-12-04-daily.md)
   - [2026-12-03 日报（第 15 期：CISA AOF 警报 + FBI Countershift / EDK II PXEcute 绕过 Secure Boot / usb2shell 物理接入即 root / 集邦中文页低点录入错误 / 零增量由 SHA256 证明）](briefings/2026-12-03-daily.md)
   - [2026-12-02 日报（第 14 期：Unit 42 TGR-STA-1128 英国能源 ICS 战役 / React2Keys 绕过 WAF 直连源站 / KEV 11-30 批次 / WAF `.git/HEAD` 实测命中）](briefings/2026-12-02-daily.md)
   - [2026-11-28 日报（第 12 期：首次执行官方 feed diff / 研报日期错位 / 硅料三轨 / 「归零」作废）](briefings/2026-11-28-daily.md)

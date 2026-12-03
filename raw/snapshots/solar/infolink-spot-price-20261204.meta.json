@@ -1,0 +1,12 @@
+{
+  "source_url": "https://www.infolink-group.com/spot-price/",
+  "fetched_at": "2026-12-04 07:14:22",
+  "http_status": 200,
+  "sha256_raw": "1a0a1894dc6508b85d0bc4c5d5eadca6b3fa4562df300643ef673d633601b709",
+  "raw_bytes": 150949,
+  "text_chars": 10000,
+  "truncated": false,
+  "domain": "solar",
+  "slug": "infolink-spot-price-20261204",
+  "gzip_decoded": false
+}
