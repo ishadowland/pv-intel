@@ -1,0 +1,12 @@
+{
+  "source_url": "https://cert.pl/uploads/docs/CERT_Polska_Energy_Sector_Incident_Report_2025.pdf",
+  "fetched_at": "2026-12-16 11:05:16",
+  "http_status": 200,
+  "sha256_raw": "4a3c3b8977155716a292e642e74e67d9deae0fad07e729349487271c9575b52d",
+  "raw_bytes": 5865318,
+  "text_chars": 60018,
+  "truncated": true,
+  "domain": "security",
+  "slug": "certpolskapolandEnergySectorIncidentReport2025",
+  "gzip_decoded": false
+}

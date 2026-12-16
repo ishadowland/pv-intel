@@ -68,6 +68,7 @@
   - [湖南省 2026 年度机制电价竞价（聚合商写入竞价主体 · 保函 Σ 公式 · 边际 30%）](policy/hunanMechanismAuction2026-2026.md)
   - [韶关市分布式光伏「四可」接入改造通知（双档硬截止日 · 不予并网 · 全流程调控测试）](policy/shaoguanSikeRetrofit2026-2026.md)
 - [🛡️ 网络安全情报](security-intel/README.md) — CVE / WAF 攻击面 / 合规基线 / 内部安全动态
+  - [波兰 30+ 风光场站遭 Wiper 擦除（FortiGate VPN 无 MFA · OT 默认口令零漏洞利用 · 改过凭据的幸存）](security-intel/polandWindSolarFarmWiperAttack2025-2026-12.md)
   - [NSA / ONCD / CISA 后量子密码迁移三件套（12-02 同日双文档 · PP-26-4956 六项行动 · AI 首现密码学基础侧）](security-intel/nsaOncdCisaPqcJointStatement2026-2026-12.md)
   - [WAF 巡检 2026-12-03 20:37 轮（全局拉黑被人工暂停至 12-10 · 零读数有了确切成因 · 已删除数首次下降）](security-intel/wafInspectionSeries20261203-2026-12.md)
   - [CISA KEV 12-03 批次 CVE-2026-87887（Acronis 备份插件 · 同一插件 60 天两次进 KEV · 版本号更高反而必须降级）](security-intel/cisaKev20261203AcronisBatch-2026-12.md)
