@@ -45,7 +45,8 @@
 
 | 快照文件 | SHA256 | 抓取时间 | 字节数 | 状态 |
 |---|---|---|---|---|
-| `raw/snapshots/security/certpolskapolandEnergySectorIncidentReport2025.md` | `4a3c3b8977155716a292e642e74e67d9deae0fad07e729349487271c9575b52d` | 2026-12-16 11:05:16 | 5,865,318 | ✅ 一手 PDF，正文 60,018 字符（**已截断**：IoC / Detection Rules / MITRE ATT&CK 映射表未入档） |
+| `raw/snapshots/security/certpolskapolandEnergySectorIncidentReport2025.pdf` | `4a3c3b8977155716a292e642e74e67d9deae0fad07e729349487271c9575b52d` | 2026-12-16 11:16 | 5,865,318 | ✅ **一手 PDF 原档（未截断）**，与 `.md` 提取版同一文件、同一 SHA256 → **检索截断不影响取证，原档可回溯** |
+| `raw/snapshots/security/certpolskapolandEnergySectorIncidentReport2025.md` | `4a3c3b8977155716a292e642e74e67d9deae0fad07e729349487271c9575b52d` | 2026-12-16 11:05:16 | 5,865,318 | ✅ 一手 PDF 提取版，正文 60,018 字符（**已截断**：IoC / Detection Rules / MITRE ATT&CK 映射表未入档） |
 | `raw/snapshots/security/poland-der-wiper-solar-farm-attack-2025-mp.md` | `422b17f11eb91d633d6178b4a63b1e6a9dcd97cc705a71f4ea0902c15506eec9` | 2026-12-16 11:05:07 | 4,115,932 | ✅ 中文公众号正文 5,419 字符（**首抓被风控 → 换 Windows UA 重抓**） |
 
 **关键原文摘录（CERT Polska 报告直读）**

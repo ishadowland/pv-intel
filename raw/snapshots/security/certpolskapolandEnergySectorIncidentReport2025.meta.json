@@ -8,5 +8,9 @@
   "truncated": true,
   "domain": "security",
   "slug": "certpolskapolandEnergySectorIncidentReport2025",
-  "gzip_decoded": false
+  "gzip_decoded": false,
+  "pdf_file": "certpolskapolandEnergySectorIncidentReport2025.pdf",
+  "pdf_bytes": 5865318,
+  "pdf_sha256": "4a3c3b8977155716a292e642e74e67d9deae0fad07e729349487271c9575b52d",
+  "pdf_note": "一手 PDF 原档（未截断），与 sha256_raw 同一文件"
 }
